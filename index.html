@@ -157,6 +157,7 @@
   .dh .one{font-size:16px;color:var(--ink-2);max-width:42em}
   .dh .badge{display:inline-block;font-size:12px;font-weight:600;background:#FFD24D;color:#5A4300;border-radius:999px;padding:1px 9px;margin-left:10px;vertical-align:8px}
   dl.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:26px 0 8px;padding:16px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
+  dl.facts.has-role{grid-template-columns:1.1fr .5fr 1.5fr 1.7fr}
   dl.facts dt{font-size:12px;color:var(--ink-3)}
   dl.facts dd{font-size:14px;margin-top:4px}
   .ds{padding:30px 0 4px;border-top:1px solid var(--line);margin-top:8px}
@@ -286,7 +287,7 @@
     .irow .n{grid-row:1 / span 3}
     .fbody{grid-template-columns:1fr}
     .fside{display:none}
-    dl.facts{grid-template-columns:1fr 1fr}
+    dl.facts,dl.facts.has-role{grid-template-columns:1fr 1fr}
     .feat{grid-template-columns:1fr}
     .stk > div{grid-template-columns:1fr;gap:6px}
     .af{flex-direction:column;align-items:stretch}
@@ -358,7 +359,7 @@
           <span class="bub blue"><b>최우수상</b> — 한국설비안전학회 대학생 부문 (2024)<svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true"><path d="M0 0h16L4 12z" fill="#1D6FE0"/></svg></span>
           <span class="bub soft"><b>ADsP</b> — 데이터분석 준전문가<svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true"><path d="M0 0h16L12 12z" fill="#EEF4FF"/></svg></span>
           <span class="bub blue"><b>SQLD</b> — SQL 개발자<svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true"><path d="M0 0h16L4 12z" fill="#1D6FE0"/></svg></span>
-          <span class="bub soft"><b>TOEIC Speaking</b> — Level 6<svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true"><path d="M0 0h16L12 12z" fill="#EEF4FF"/></svg></span>
+          <span class="bub soft"><b>TOEIC Speaking</b> — Level 6 (IM3, 130점)<svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true"><path d="M0 0h16L12 12z" fill="#EEF4FF"/></svg></span>
           <span class="bub blue"><b>한국사능력검정</b> — 3급<svg width="16" height="12" viewBox="0 0 16 12" aria-hidden="true"><path d="M0 0h16L4 12z" fill="#1D6FE0"/></svg></span>
         </div>
       </div>
@@ -389,24 +390,24 @@
       <div class="irow ko" data-reveal>
         <div class="n">01</div>
         <div><h3>삼성청년SW·AI아카데미</h3><div class="org">SSAFY</div></div>
-        <div><p>생성형 AI 작동 원리, AI 코딩 어시스턴트 활용, MCP 기반 챗봇과 AI 뉴스 큐레이션 웹 서비스 구현, LangChain·Agent, 파인튜닝, AI 거버넌스(윤리·데이터 보안)를 학습했습니다.</p></div>
+        <div><p>생성형 AI 작동 원리, AI 코딩 어시스턴트 활용, MCP 기반 챗봇과 AI 뉴스 큐레이션 웹 서비스 구현, LangChain·Agent, 파인튜닝, AI 거버넌스(윤리·데이터 보안)를 학습했습니다. 팀 프로젝트마다 MCP로 AI와 Jira·GitLab·Notion을 연결한 협업 자동화를 만들어 팀원 전원이 사용했습니다.</p></div>
         <div class="d">2026.01 – 2026.12</div>
       </div>
       <div class="irow ko" data-reveal>
         <div class="n">02</div>
         <div><h3>알고리즘 스터디</h3><div class="org">주 1회 · 노션 기록</div></div>
         <div><p>매주 1문제 이상을 풀고 '문제 링크 → 접근 아이디어 → 핵심 로직 → 복잡도 → 코드' 순서로 정리해 공유합니다.</p><p class="res">비슷한 유형 접근 시간 1시간 이상 → 20~30분</p></div>
-        <div class="d">2026.01 – 현재</div>
+        <div class="d">2026.01 – 2026.06</div>
       </div>
       <div class="irow ko" data-reveal>
         <div class="n">03</div>
-        <div><h3>도봉구청 사무보조</h3><div class="org">민원여권과</div></div>
+        <div><h3>도봉구청 청년 구정 체험단</h3><div class="org">사무보조, 민원여권과</div></div>
         <div><p>서고 자료 전체를 3명이 구역을 나눠 엑셀로 목록화했습니다. 정렬·필터로 빈칸과 중복값을 찾아 원본과 대조했습니다.</p><p class="res">약 800건 2주 내 목록화 · 최종 누락 0건</p></div>
-        <div class="d">2025.07</div>
+        <div class="d">2025.07 – 2025.08</div>
       </div>
       <div class="irow ko" data-reveal>
         <div class="n">04</div>
-        <div><h3>학과 학생회 홍보부</h3><div class="org">인스타그램 채널 운영</div></div>
+        <div><h3>학과 학생회 홍보부</h3><div class="org">홍보부장 · 인스타그램 채널 운영</div></div>
         <div><p>게시물 기획, 템플릿 제작, 업로드 일정 관리를 맡았습니다. 행사 정보를 D-5까지 구글폼으로 받고 공지·후기·모집 3종 템플릿으로 제작을 표준화했습니다.</p><p class="res">공지 게시 시점 행사 전날·당일 → 대부분 D-2~D-3</p></div>
         <div class="d">2022.03 – 2025.06</div>
       </div>
@@ -460,7 +461,7 @@ const PROJECTS = [
   {
     id:'dongle',
     title:'동글서울',
-    type:'SSAFY 자율 프로젝트', period:'2026.10 – 2026.11', team:'6인',
+    type:'SSAFY 자율 프로젝트', period:'2026.10 – 2026.12', team:'6인',
     one:'실제 서울 25개 구 모양의 섬을 주민 캐릭터로 돌아다니며 명소를 구경하고 미니게임을 즐기는 3D 멀티플레이 웹 게임',
     overview:'접속한 모든 사용자가 같은 서울섬 하나에 들어와 서로 보고, 채팅하고, 인사할 수 있습니다. 섬 곳곳의 상점에서 옷·가구·헤어·외모를 사서 꾸미고, 집을 사고 넓힐 수 있습니다. 사람처럼 접속해 생활하는 AI 주민과, 사진이나 손그림으로 나만의 3D 자동차·탈것을 만들어 타는 기능도 있습니다.',
     features:[
@@ -506,7 +507,7 @@ const PROJECTS = [
   {
     id:'malo',
     title:'MALO — My Agent for Linked Orders',
-    type:'SSAFY 핀테크 특화 프로젝트', period:'2026.08 – 2026.09', team:'5인',
+    type:'SSAFY 핀테크 특화 프로젝트', period:'2026.08 – 2026.10', team:'5인', role:'AI 에이전트 및 백엔드 개발',
     one:'말로 입력한 투자 아이디어를 검증 가능한 전략 규칙으로 바꾸고, 사용자가 승인한 전략만 내 PC에서 모의투자로 실행하는 개인 투자 에이전트',
     overview:'AI는 자연어를 전략 규칙(DSL)으로 바꾸는 역할만 하고, 사용자가 승인한 버전만 LLM 개입 없이 상태 머신이 여러 날 실행합니다. 토스 키·전략·데이터는 사용자 PC를 떠나지 않으며, 기본은 모의투자 모드입니다.',
     features:[
@@ -549,7 +550,7 @@ const PROJECTS = [
   {
     id:'qubi',
     title:'Qubi',
-    type:'SSAFY 공통 프로젝트', period:'2026.07 – 2026.08', team:'5인',
+    type:'SSAFY 공통 프로젝트', period:'2026.07 – 2026.08', team:'5인', role:'Chrome 확장 개발(로컬 AI 수정·생성 코드 검증·샌드박스 실행)',
     one:'아이디어를 말하면 AI가 HTML 미니게임을 만들어 주고, 등록·플레이·공유할 수 있는 서비스와 오프라인 Chrome 확장 프로그램',
     overview:'웹에서는 AI가 요구사항을 분석해 게임을 생성하고, Chrome 확장 프로그램에서는 브라우저 안에서 도는 로컬 모델로 인터넷 없이 게임을 수정하고 플레이할 수 있습니다.',
     features:[
@@ -593,7 +594,7 @@ const PROJECTS = [
   {
     id:'lidar',
     title:'Woori-Care LiDAR',
-    type:'우리은행 × SSAFY AI-금융소비자보호 아이디어 경진대회 · 기획서', period:'2026.06', team:'3인',
+    type:'우리은행 × SSAFY AI-금융소비자보호 아이디어 경진대회 · 기획서', period:'2026.05 – 2026.06', team:'3인', role:'민원 데이터 분석 및 서비스 기획',
     one:'인앱 행동 로그로 고객 불만을 민원 발생 전에 감지해 대응하는 금융 소비자보호 AI 서비스 기획',
     overview:'우리은행 민원 공시를 분석해, AI로 바꿀 수 없는 금리·한도 불만 대신 불만을 민원으로 번지게 하는 인앱 프로세스 단절을 타깃으로 정했습니다. 이미 터진 민원을 수습하는 사후 AI가 아니라, 불만이 폭발하기 전에 감지하는 선제적 AI를 제안했습니다.',
     labels:{ features:'제안 기능', stack:'제안 기술', arch:'제안 AI 파이프라인', trouble:'기획 포인트' },
@@ -633,7 +634,7 @@ const PROJECTS = [
   {
     id:'ratetrip',
     title:'Rate-trip',
-    type:'SSAFY 관통 프로젝트', period:'2026.05 – 2026.06', team:'2인',
+    type:'SSAFY 관통 프로젝트', period:'2026.06', team:'2인', role:'환율 자동 수집·장애 대체 및 근거 기반 AI 어드바이저 개발',
     one:'환율 데이터를 분석해 여행자에게 환전 시점을 안내하는 AI 환율 어드바이저 웹 서비스',
     overview:'환전 시점을 판단할 기준이 없고, 환율 정보와 여행 준비가 따로 떨어져 있는 불편에서 출발했습니다. 한국은행 ECOS 환율을 분석해 환전 타이밍을 등급으로 보여주고, 여행 준비부터 AI 상담·커뮤니티까지 하나의 흐름으로 연결했습니다.',
     features:[
@@ -676,7 +677,7 @@ const PROJECTS = [
   {
     id:'hearstory',
     title:'HearStory 史談',
-    type:'SSAFY × 카카오테크 부트캠프 아이디어 해커톤 · 기획서', period:'2026.05', team:'7인',
+    type:'SSAFY × 카카오테크 부트캠프 아이디어 해커톤 · 기획서', period:'2026.05', team:'7인', role:'RAG 기반 해설 구조 및 화면 흐름 기획',
     one:'AI 해설사·역사 인물 페르소나와 대화하며 국가유산을 탐방하는 서비스 기획',
     overview:'국가유산 방문객은 1,700만 명이지만 관람은 인증샷 위주로 소비되고, 지역 유산은 여전히 어려운 텍스트 안내판에 의존합니다. 정보의 불균형·소통의 단절·보상의 부재를 해결하기 위해, 탐방 전 동기 부여부터 기록·공유까지 하나의 여정으로 연결하는 서비스를 기획했습니다.',
     labels:{ features:'제안 기능', stack:'제안 기술', arch:'제안 AI 파이프라인', trouble:'기획 포인트' },
@@ -718,7 +719,7 @@ const PROJECTS = [
   {
     id:'review',
     title:'호텔 리뷰 감성분석을 통한 서비스 품질 개선 연구',
-    type:'종합설계 (졸업작품)', period:'2025.09 – 2025.11', team:'2인',
+    type:'종합설계 (졸업작품)', period:'2025.09 – 2025.11', team:'2인', role:'데이터 전처리 및 모델 학습·평가',
     one:'한국어 호텔 리뷰를 감성 분류하고, 서비스 항목별 불만 요인을 추출하는 분석 시스템',
     overview:'호텔 리뷰에는 비표준어·신조어·중의적 표현이 많아 규칙 기반이나 키워드 매칭으로는 분석이 어렵습니다. 감성 분류 모델에 토픽 모델링을 결합해, 어떤 서비스 항목에서 불만이 나오는지까지 설명할 수 있게 했습니다.',
     labels:{ arch:'분석 파이프라인' },
@@ -759,24 +760,24 @@ const PROJECTS = [
     id:'erpmes',
     award:'최우수상',
     title:'ERP/MES 연동을 통한 생산 및 품질 관리 시스템',
-    type:'한국설비안전학회 학술대회', period:'2024.10', team:'4인',
+    type:'한국설비안전학회 학술대회', period:'2024.03 – 2024.10', team:'4인', role:'ERP-MES 연동 구조 및 현장 입력 방식 설계',
     one:'실제 기업(A사)의 생산·품질 관리 문제를 분석하고 ERP-MES 연동 구조를 설계한 스마트팩토리 사례 연구',
     overview:'수주 정보 확인이 늦고, 생산계획과 검사 실적을 수기로 관리하며, 자재 위치가 자주 바뀌어 재고 파악이 어려운 A사의 문제를 분석했습니다. 신규 MES를 기존 ERP와 연동해 생산·품질 데이터를 일관되게 관리하는 구조를 설계했습니다. 2024년 10월 한국설비안전학회 학술대회에서 「A기업의 시스템 개선을 위한 생산 및 품질관리 대책 마련」을 주제로 발표해 최우수상을 받았습니다.',
     labels:{ arch:'시스템 구조', trouble:'설계 판단' },
     features:[
       ['생산관리','작업지시 조회, 생산실적 등록, 가동·비가동 이력 관리'],
       ['품질관리','수입검사·공정검사 실적 테이블화와 조회·관리 화면'],
-      ['현장 입력','PDA·바코드로 원자재 입출고와 LOT 정보를 현장에서 즉시 등록'],
+      ['현장 입력','바코드 스캔만으로 원자재 입출고와 LOT 정보를 현장에서 바로 등록, 입력 항목 최소화'],
       ['재고·LOT 추적','창고 로케이션별 재고 현황, LOT별 추적'],
       ['실시간 연동','공정검사 부적합 발생 시 ERP로 즉시 전송'],
     ],
     stack:{
       System:['ERP','MES','인터페이스 테이블 (System Link)'],
       Data:['RDBMS 테이블 설계'],
-      Device:['PDA','바코드 스캐너'],
+      Device:['바코드 스캐너'],
     },
     arch:[
-      ['현장 PDA · 바코드','MES','System Link (인터페이스 테이블)','ERP'],
+      ['현장 바코드 스캔','MES','System Link (인터페이스 테이블)','ERP'],
     ],
     trouble:[
       { t:'ERP와 MES를 어떻게 연결할 것인가',
@@ -789,11 +790,11 @@ const PROJECTS = [
         cause:'배치 전송은 서버 부담이 적지만, 부적합품이 나왔을 때 즉시 대응할 수 없습니다.',
         solve:'후속 공정 중단이나 자재 투입 차단이 바로 가능하도록, 부적합 발생 같은 이벤트가 생기는 즉시 보내는 실시간 전송을 택했습니다.',
         result:'부적합이 생기는 즉시 후속 공정을 멈추거나 자재 투입을 막을 수 있는 구조가 됐습니다.' },
-      { t:'현장 데이터가 늦고 틀리게 들어오던 문제',
-        problem:'실시간으로 전송해도 시스템에 들어오는 실적 자체가 늦고 오입력이 많으면 의미가 없었습니다.',
-        cause:'작업자가 현장에서 메모한 뒤 사무실 PC로 이동해 나중에 입력하는 방식이었습니다.',
-        solve:'바코드 스캐너가 달린 PDA로 현장에서 LOT 정보를 바로 스캔·등록하게 하고, 원자재 입출고와 재고 위치도 같은 방식으로 기록하게 설계했습니다.',
-        result:'실적이 발생한 시점에 정확한 값으로 들어오는 구조가 되어, LOT 추적과 재고 위치 파악이 가능해졌습니다.' },
+      { t:'PDA 입력 제안을 바코드 스캔으로 바꾼 과정',
+        problem:'작업자가 현장에서 메모한 뒤 사무실 PC에서 나중에 입력해, 실적이 늦게 들어오고 오입력이 많았습니다.',
+        cause:'처음에는 PDA 현장 입력을 제안했지만, 20년 넘게 현장을 맡아 온 생산관리자가 반대했습니다. 현장을 다시 보니 작업자들이 장갑을 낀 채 일해 작은 화면에 입력하기 어려웠고, 바쁠 때는 기록을 몰아서 했습니다.',
+        solve:'PDA 대신 바코드 스캐너로 스캔만 하면 LOT 정보가 등록되게 하고, 입력 항목을 최소화했습니다. 도입 초기에는 기존 수기 양식과 병행해 데이터를 대조하는 기간을 두었습니다.',
+        result:'관리자도 현장 부담이 적다며 동의해 최종 설계안이 됐고, 실적이 발생한 시점에 정확한 값으로 들어오는 구조가 됐습니다.' },
     ],
     links:[],
   },
@@ -995,10 +996,11 @@ const TS_VIZ = {
         { cap:'대안: 배치 전송', steps:['부적합 발생','정해진 시점에 모아서 전송','!즉시 대응 불가'], note:'서버 부담은 적음' },
         { cap:'선택: 실시간 전송', steps:['부적합 발생','+즉시 ERP 전송',['후속 공정 중단','자재 투입 차단']] },
       ]},
-    { title:'현장에서 바로 스캔해, 실적이 생긴 시점에 정확한 값으로 입력',
+    { title:'PDA 입력 대신 스캔만으로 등록해, 현장 부담을 줄이고 실적이 생긴 시점에 입력',
       blocks:[
-        { cap:'전', steps:['현장에서 메모','사무실 PC로 이동','!나중에 입력 → 지연 · 오입력'] },
-        { cap:'후', steps:['+바코드 PDA로 현장에서 스캔',['+LOT 정보 등록','+원자재 입출고 · 재고 위치 기록'],'LOT 추적 · 재고 위치 파악'] },
+        { cap:'전', steps:['현장에서 메모','사무실 PC에서 나중에 입력','!지연 · 오입력'] },
+        { cap:'처음 제안: PDA 현장 입력', steps:['PDA로 현장에서 입력','!장갑 낀 채 작은 화면 입력이 어려움','!생산관리자 반대'], note:'바쁠 때는 기록을 몰아서 하던 현장' },
+        { cap:'최종 설계안: 바코드 스캔', steps:[['+스캔만 하면 LOT 정보 등록','+입력 항목 최소화'],'+도입 초기 수기 양식과 병행해 데이터 대조','발생 시점에 정확한 값으로 입력'] },
       ]},
   ],
   yanolja:[
@@ -1109,7 +1111,7 @@ function renderViz(v){
 function renderDetail(p){
   const c = COVERS[p.id] || {};
   const L = Object.assign({ features:'주요 기능', stack:'기술 스택', arch:'아키텍처', trouble:'트러블슈팅' }, p.labels||{});
-  const facts = [['기간',p.period],['인원',p.team],['유형',p.type]]
+  const facts = [['기간',p.period],['인원',p.team],['유형',p.type],['역할',p.role]]
     .filter(r => r[1]).map(([k,v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('');
   const sec = (n, t, body) => `<section class="ds"><div class="ds-h"><span class="ds-n">${n}</span><h4>${t}</h4></div>${body}</section>`;
   const shots = c.video
@@ -1132,7 +1134,7 @@ function renderDetail(p){
   return `<div class="dh"><div class="meta">${pad(PROJECTS.indexOf(p)+1)} / ${pad(PROJECTS.length)}</div>
       <h3>${esc(p.title)}${p.award ? `<span class="badge">${esc(p.award)}</span>` : ''}</h3>
       <p class="one">${esc(p.one)}</p></div>
-    <dl class="facts">${facts}</dl>
+    <dl class="facts${p.role ? ' has-role' : ''}">${facts}</dl>
     ${sec(num(),'소개',`<p class="ov">${esc(p.overview)}</p>${shots ? `<div class="shots">${shots}</div>` : ''}`)}
     ${sec(num(),L.features,feats)}
     ${sec(num(),L.stack,stack)}
